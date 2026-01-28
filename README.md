@@ -13,6 +13,11 @@ Expert startup strategy council with 6 advisors for validation, PMF, business mo
 
 ## Installation
 
+### npx skills add (recommended)
+```bash
+npx skills add antonioc-cl/startup-strategy-council
+```
+
 ### Claude Code
 ```bash
 /plugin add https://github.com/antonioc-cl/startup-strategy-council
