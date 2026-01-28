@@ -15,7 +15,7 @@ Expert startup strategy council with 6 advisors for validation, PMF, business mo
 
 ### Claude Code
 ```bash
-/plugin add https://github.com/TOPAiiN/startup-strategy-council
+/plugin add https://github.com/antonioc-cl/startup-strategy-council
 ```
 
 ### Claude.ai
